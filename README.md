@@ -150,12 +150,16 @@ alt="Pallab Bag GitHub Stats"
 
 <!-- GitHub Activity Graph -->
 
-<img
+<!-- <img
   alt="Pallab GitHub Activity Chart"
   width="90%"
   src="https://github-readme-activity-graph.vercel.app/graph?username=PALLAB2005&bg_color=000000&line=ffb812&area=true&color=8135fc&hide_border=false&hide_title=false"
+/> -->
+<img
+  alt="Pallab GitHub Activity Chart"
+  width="90%"
+  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=PALLAB2005&bg_color=000000&line=ffb812&area=true&color=8135fc&hide_border=false&hide_title=false"
 />
-
 </div>
 
 
