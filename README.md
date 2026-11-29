@@ -260,19 +260,6 @@ src="https://github.com/PALLAB2005/PALLAB2005/blob/main/Assets_Used/Gifs/marquee
 
 
 
-- [SHYAM-1920](https://github.com/SHYAM-1920/SHYAM-1920) · ★ 0
-
-</details>
-
-<details>
-<summary><b>🧰 Stack</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=shyam-1920&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318889531%3Fu%3D964edcfdb6e19759ade5e87d03a9064b158fa847%26v%3D4" alt="shyam-1920 stack visual" />
-</p>
-
-</details>
 
 <details>
 <summary><b>📊 By the numbers</b></summary>
