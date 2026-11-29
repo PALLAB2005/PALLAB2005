@@ -257,9 +257,6 @@ src="https://github.com/PALLAB2005/PALLAB2005/blob/main/Assets_Used/Gifs/marquee
 
 
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=shyam-1920"><img src="https://www.gitskins.com/api/section/hero?username=shyam-1920&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318889531%3Fu%3D964edcfdb6e19759ade5e87d03a9064b158fa847%26v%3D4" alt="shyam-1920 hero visual" /></a>
-</p>
 
 <p align="center"><b>Shyam</b> · Product-minded developer<br/><sub>Building in public on GitHub.</sub></p>
 
