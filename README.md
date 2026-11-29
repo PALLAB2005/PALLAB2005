@@ -245,3 +245,78 @@ src="https://github.com/PALLAB2005/PALLAB2005/blob/main/Assets_Used/Gifs/marquee
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=shyam-1920"><img src="https://www.gitskins.com/api/section/hero?username=shyam-1920&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318889531%3Fu%3D964edcfdb6e19759ade5e87d03a9064b158fa847%26v%3D4" alt="shyam-1920 hero visual" /></a>
+</p>
+
+<p align="center"><b>Shyam</b> · Product-minded developer<br/><sub>Building in public on GitHub.</sub></p>
+
+<p align="center"><a href="https://github.com/shyam-1920">GitHub</a></p>
+
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=shyam-1920&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318889531%3Fu%3D964edcfdb6e19759ade5e87d03a9064b158fa847%26v%3D4" alt="shyam-1920 projects visual" />
+</p>
+
+- [SHYAM-1920](https://github.com/SHYAM-1920/SHYAM-1920) · ★ 0
+
+</details>
+
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=shyam-1920&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318889531%3Fu%3D964edcfdb6e19759ade5e87d03a9064b158fa847%26v%3D4" alt="shyam-1920 stack visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
+
+<b>1</b> public repositories, <b>0</b> stars, <b>19</b> contributions in the last year, a longest streak of <b>2</b> days and <b>3</b> followers.
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=shyam-1920&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318889531%3Fu%3D964edcfdb6e19759ade5e87d03a9064b158fa847%26v%3D4" alt="shyam-1920 stats visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=shyam-1920&theme=neon" alt="shyam-1920 contribution activity" />
+</p>
+
+</details>
+
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=shyam-1920&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318889531%3Fu%3D964edcfdb6e19759ade5e87d03a9064b158fa847%26v%3D4" alt="shyam-1920 social visual" />
+</p>
+
+</details>
+
+<p align="center"><sub>Shyam · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=shyam-1920">GitSkins</a></sub></p>
