@@ -260,15 +260,7 @@ src="https://github.com/PALLAB2005/PALLAB2005/blob/main/Assets_Used/Gifs/marquee
 
 
 
-
-<details>
-<summary><b>📊 By the numbers</b></summary>
-<br/>
-
-<b>1</b> public repositories, <b>0</b> stars, <b>19</b> contributions in the last year, a longest streak of <b>2</b> days and <b>3</b> followers.
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=shyam-1920&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318889531%3Fu%3D964edcfdb6e19759ade5e87d03a9064b158fa847%26v%3D4" alt="shyam-1920 stats visual" />
+ww.gitskins.com/api/section/stats?username=shyam-1920&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318889531%3Fu%3D964edcfdb6e19759ade5e87d03a9064b158fa847%26v%3D4" alt="shyam-1920 stats visual" />
 </p>
 
 </details>
