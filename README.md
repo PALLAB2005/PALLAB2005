@@ -34,10 +34,6 @@ I'm **Pallab Bag**, a passionate **Frontend Developer**, aspiring **Full-Stack D
 
 `- "Building Experiences, Not Just Websites!"`
 
-- 🚀 Building modern web applications and exploring real-world project ideas.
-- 🌱 Learning advanced React.js, Node.js, Django, Three.js, and modern web technologies.
-- 💻 Exploring UI/UX design, full-stack development, and open-source projects.
-- 🥰 Always curious about technology, creative ideas, and new innovations!
 
 
 - <img align='left' src="https://github.com/PALLAB2005/PALLAB2005/blob/main/Assets_Used/Gifs/Port_Shocking.gif?raw=true" width="25">I’m currently working on 
