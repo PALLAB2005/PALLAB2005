@@ -24,6 +24,22 @@
 </p>
 </p>
 
+
+
+## About Me
+
+Hello, There! 👋
+
+I'm **Pallab Bag**, a passionate **Frontend Developer**, aspiring **Full-Stack Developer**, **UI Enthusiast**, and **Freelancer** based in **Kolkata, India**. I enjoy building modern, responsive web applications, creating user-friendly interfaces, and turning ideas into practical digital solutions!
+
+`- "Building Experiences, Not Just Websites!"`
+
+- 🚀 Building modern web applications and exploring real-world project ideas.
+- 🌱 Learning advanced React.js, Node.js, Django, Three.js, and modern web technologies.
+- 💻 Exploring UI/UX design, full-stack development, and open-source projects.
+- 🥰 Always curious about technology, creative ideas, and new innovations!
+
+
 - <img align='left' src="https://github.com/PALLAB2005/PALLAB2005/blob/main/Assets_Used/Gifs/Port_Shocking.gif?raw=true" width="25">I’m currently working on 
 ![Python](https://img.shields.io/badge/Python-14354C?style=flat&logo=python&logoColor=white)
 ![React](https://img.shields.io/badge/-React-3b2e5a?style=plastic&logo=react)
