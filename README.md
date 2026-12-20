@@ -127,6 +127,13 @@ alt="Pallab Bag GitHub Stats"
 </td>
 
 <td align="center"> -->
+
+<!-- GitHub Stats -->
+<img
+  width="420"
+  src="https://github-readme-stats.vercel.app/api?username=PALLAB2005&theme=merko&hide_border=false&show_icons=true&include_all_commits=true&count_private=true"
+  alt="Pallab Bag GitHub Stats"
+/>
 <!-- GitHub Stats -->
 
 
