@@ -118,11 +118,21 @@ I'm **Pallab Bag**, a passionate **Frontend Developer**, aspiring **Full-Stack D
 <td align="center">
 
 <!-- GitHub Stats -->
-<img
+<!-- <img
   width="420"
   src="https://github-readme-stats.shion.dev/api?username=PALLAB2005&theme=merko&hide_border=false&include_all_commits=false&count_private=false"
 alt="Pallab Bag GitHub Stats"
 /> 
+
+</td>
+
+<td align="center"> -->
+<!-- GitHub Stats -->
+<img
+  width="420"
+  src="https://github-readme-stats.shion.dev/api?username=PALLAB2005&theme=merko&hide_border=false&include_all_commits=false&count_private=false"
+  alt="Pallab Bag GitHub Stats"
+/>
 
 </td>
 
