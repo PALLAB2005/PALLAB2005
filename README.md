@@ -138,7 +138,7 @@ alt="Pallab Bag GitHub Stats"
 
 
 <!-- Most Languages Used -->
-
+<!-- 
 <img
   width="320"
   src="https://github-readme-stats.shion.dev/api/top-langs/?username=PALLAB2005&theme=merko&hide_border=false&include_all_commits=false&count_private=false&layout=compact"
@@ -153,8 +153,23 @@ alt="Pallab Bag GitHub Stats"
 
 <br>
 
-<div align="center">
+<div align="center"> -->
 
+<!-- Most Languages Used -->
+<img
+  width="320"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=PALLAB2005&theme=merko&hide_border=false&layout=compact"
+  alt="Pallab Bag Top Languages"
+/>
+
+</td>
+
+</tr>
+</table>
+
+<br>
+
+<div align="center">
 <!-- GitHub Streak -->
 
 <img
