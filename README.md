@@ -128,15 +128,7 @@ alt="Pallab Bag GitHub Stats"
 
 <td align="center"> -->
 <!-- GitHub Stats -->
-<img
-  width="420"
-  src="https://github-readme-stats.shion.dev/api?username=PALLAB2005&theme=merko&hide_border=false&include_all_commits=false&count_private=false"
-  alt="Pallab Bag GitHub Stats"
-/>
 
-</td>
-
-<td align="center">
 
 <!-- Most Languages Used -->
 
